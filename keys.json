@@ -1,0 +1,8 @@
+{
+  "global": {
+    "ctrl-cmd-m": "mod.open:netease-mini",
+    "ctrl-cmd-p": "netease-mini.toggle",
+    "ctrl-cmd-left": "netease-mini.previous",
+    "ctrl-cmd-right": "netease-mini.next"
+  }
+}

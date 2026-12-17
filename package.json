@@ -1,0 +1,5 @@
+{
+  "name": "herdr-netease-mini",
+  "private": true,
+  "scripts": { "test": "python3 -m unittest discover test" }
+}
